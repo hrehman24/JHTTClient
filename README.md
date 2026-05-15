@@ -10,7 +10,7 @@ This service adds value on top of Beatify API by providing:
 
 Main API target:
 
-- `http://130.162.240.153:5000/Beatify/api/v1`
+- `https://jhtt-api.onrender.com/Beatify/api/v1`
 
 Service base URL (local):
 

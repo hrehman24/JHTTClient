@@ -6,7 +6,7 @@ from typing import Any
 import requests
 from flask import Flask, jsonify
 
-BASE_URL = "http://130.162.240.153:5000/Beatify/api/v1"
+BASE_URL = "https://jhtt-api.onrender.com/Beatify/api/v1"
 TIMEOUT = 10
 
 app = Flask(__name__)
